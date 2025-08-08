@@ -1,18 +1,45 @@
-# AI PDF Summarizer
+AI PDF Summarizer
 
-This project is a Python application that uses AI to analyze and summarize the content of PDF files. It extracts text and tables, generates a concise summary and a list of key topics using the OpenAI API, and saves the output as a clean Markdown file.
+This project is a Python application that uses AI to analyze and summarize the content of PDF files.
+It extracts text and tables, generates a concise summary and a list of key topics using the OpenAI API, and saves the output as a clean Markdown file.
+Features
 
-## Features
+    📄 Extracts all text from a PDF.
 
--   Extracts all text from a PDF.
--   Extracts all tables and converts them to Markdown format.
--   Uses a large language model (LLM) to generate a high-quality summary.
--   Outputs a single, easy-to-read Markdown file with the summary and tables.
+    📊 Extracts all tables and converts them to Markdown format.
 
-## Setup
+    🤖 Uses a Large Language Model (LLM) to generate a high-quality summary.
 
-### 1. Clone the Repository
+    📝 Outputs a single, easy-to-read Markdown file with the summary and tables.
 
-```bash
+Setup
+1. Clone the repository
+
 git clone <your-repo-url>
 cd pdf-processor
+
+2. Create a virtual environment & install dependencies
+
+python -m venv venv
+source venv/bin/activate   # Mac/Linux
+venv\Scripts\activate      # Windows
+
+pip install -r requirements.txt
+
+3. Set up environment variables
+
+Create a .env file in the root folder with:
+
+OPENAI_API_KEY=your_api_key_here
+
+Usage
+
+Run the script with:
+
+python src/main.py path/to/your.pdf
+
+Example:
+
+python src/main.py data/sample.pdf
+
+Output will be saved in the outputs/ folder as a Markdown file.
